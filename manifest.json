@@ -1,8 +1,8 @@
 {
   "major": 1,
   "minor": 2,
-  "patch": 27,
+  "patch": 28,
   "label": "Pro",
-  "download_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse_Consist_Maker_Pro_v1.2.27.zip",
-  "changelog": "- Railverse Consist Maker Pro v1.2.27 Pro\n- Fixed: 404 update error resolved\n- Fixed: python311.dll not found error resolved\n- Professional glossy dark UI\n- Standalone onedir EXE folder (no Python needed)\n- Built-in 1-click ZIP auto-updater"
+  "download_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse_Consist_Maker_Pro_v1.2.28.zip",
+  "changelog": "- Railverse Consist Maker Pro v1.2.28 Pro\n- New Concept 3 Matte & Glossy Dark UI with crisp 8px corners and soft crimson glow\n- Railverse logo integrated in header\n- Standalone onedir EXE folder (no python311.dll error)\n- Built-in 1-click ZIP auto-updater"
 }
