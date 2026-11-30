@@ -1,8 +1,8 @@
 {
   "major": 1,
   "minor": 2,
-  "patch": 33,
+  "patch": 37,
   "label": "Pro",
-  "download_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse_Consist_Maker_Pro_v1.2.31.zip",
-  "changelog": "- Railverse Consist Maker Pro v1.2.31 Pro\n- Removed laggy embedded 3D OpenGL loader — Consist Editor & Model Browser now load in <10ms!\n- Auto-loads ALL .con consists (Freight, Passenger, EMU) with OK / BROKEN badges\n- Clickable Visual Train-Strip + 1-Click Smart Fix + Fix All Broken (Auto-Match)\n- Full TRAINSET browsing (WAP-7, WAG-9, LHB, ICF, Freight) with specs, folder photo preview, & external SView button"
+  "download_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse_Consist_Maker_Pro_v1.2.37.zip",
+  "changelog": "Tab order & names updated: 1. Consist Editor, 2. Consist Replacer, 3. Consist Maker; plus Caboose Auto-Fix lock, Side-panel Locomotive Picker, and Paid-to-Freeware Replacer."
 }
