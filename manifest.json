@@ -1,8 +1,9 @@
 {
   "major": 1,
   "minor": 2,
-  "patch": 12,
+  "patch": 21,
   "label": "Pro",
-  "download_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/MSTS_Consist_Maker_Patch_v1.2.12.zip",
+  "download_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/MSTS_Consist_Maker_Patch_v1.2.21.zip",
+  "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
   "changelog": "Latest update"
 }
