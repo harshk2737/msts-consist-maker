@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 2,
+  "patch": 3,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.2 Pro: Fixed auto-updater restart crash (_tkinter DLL/temp folder lock), CBC/GS rake fetching (all GS & SLR coaches), and + New Consist in Consist Editor."
+  "changelog": "RailVerse NextGen v1.0.3 Pro: Auto-updater verification patch (clean detached restart, CBC/GS rake fetching, and + New Consist)."
 }
