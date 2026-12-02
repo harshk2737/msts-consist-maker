@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 7,
+  "patch": 8,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.7 Pro: Added Target AI Honker selector in Replacement Preview and fixed bottom action button overflow/clipping when removing AI Honkers."
+  "changelog": "RailVerse NextGen v1.0.8 Pro: Bundled VC++ Runtime DLLs (fixes python311.dll error on other PCs), cleaned Python env on update restart, and added Admin-Approved Registration + HWID PC Lock."
 }
