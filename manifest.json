@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 6,
+  "patch": 7,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.6 Pro: Smart AI Honker Auto-Fix & Removal (auto-replaces if AI Honker exists in TRAINSET, or prompts to cleanly strip missing AI Honkers across Consist Editor, Activity Editor & Replacer)."
+  "changelog": "RailVerse NextGen v1.0.7 Pro: Added Target AI Honker selector in Replacement Preview and fixed bottom action button overflow/clipping when removing AI Honkers."
 }
