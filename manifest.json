@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 9,
+  "patch": 10,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.9 Pro: Glowing logo-only header, red Auto-Fix Broken, pro Replacer cards, exact 8/16/20 Vande Bharat, 8/12/20 MEMU, CR/WR 12/15/AC EMU with manual DC picker, Shatabdi/Tejas Consist Maker, VG Clean/Dirty Variant Mix, Freeware->Paid & Normal->TBoard Replacer modes."
+  "changelog": "RailVerse NextGen v1.0.10 Pro: Fixed SLR->Sleeper TBoard mismatch, isolated HR locos from Auto-Edit/Auto-Fix, and enforced strict zero-mixing for Double-Stack / BLCA / BLCB / CONCOR container freight."
 }
