@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 4,
+  "patch": 5,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.4 Pro: Fixed PyInstaller 6 _PYI_* environment inheritance on auto-update restart."
+  "changelog": "RailVerse NextGen v1.0.5 Pro: Verified seamless one-click auto-update, CBC/GS rake fetching, and + New Consist."
 }
