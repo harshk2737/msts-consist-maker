@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 14,
+  "patch": 15,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.14 Pro: Smart MSTS / TRAINS / TRAINSET / parent & custom stock folder auto-detection, crash-proof per-folder TRAINSET scanning (fixes 0 Stock on locked/antivirus-guarded folders), Drive-root preservation, and accurate empty-TRAINSET warning."
+  "changelog": "RailVerse NextGen v1.0.15 Pro: Made Cloudflare server the single source of truth for 1-PC HWID lock (fixes stale local PC lock deadlock after admin account reset or email typo fix) plus Smart MSTS/TRAINSET detection."
 }
