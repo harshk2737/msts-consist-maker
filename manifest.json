@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 11,
+  "patch": 12,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.11 Pro: Fixed stale EaseMyTrip rake fetch priority (accurate live coach positions + GS coaches), cleaned EOG/SLR class display, and added Closed Window (Sleeper & General Only) + Realistic Mix + Closed Window modes in VG Variant Mix."
+  "changelog": "RailVerse NextGen v1.0.12 Pro: Added online Suggestions Box modal (Cloudflare D1), Universal VG/BGPro TBoard detection with pair-train & Normal LHB fallback, and full Consist Editor Refresh (CONSISTS + TRAINSET + active consist health)."
 }
