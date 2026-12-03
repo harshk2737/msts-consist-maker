@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 12,
+  "patch": 13,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.12 Pro: Added online Suggestions Box modal (Cloudflare D1), Universal VG/BGPro TBoard detection with pair-train & Normal LHB fallback, and full Consist Editor Refresh (CONSISTS + TRAINSET + active consist health)."
+  "changelog": "RailVerse NextGen v1.0.13 Pro: RSA/Rake-Sharing TBoard support, Consist Editor Select-All / Multi-Select Batch Auto-Fix & Multi-Consist Save fix, Strict Payware/Freeware Loco toggle, Special Coach isolation (Camping/RMS/Medical/ART/OHE/Vistadome/Parcel), Zero LHB/ICF mixing, Strict Paid->Paid preservation, Unified Activity Editor Auto-Fix, and Smart Pack + Loco-Matched AI Honker Replacer (BKS/MGW/JISOO + WAP7/WAG9/ALCO/EMD/VB)."
 }
