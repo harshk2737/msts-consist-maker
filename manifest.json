@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 15,
+  "patch": 16,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.15 Pro: Made Cloudflare server the single source of truth for 1-PC HWID lock (fixes stale local PC lock deadlock after admin account reset or email typo fix) plus Smart MSTS/TRAINSET detection."
+  "changelog": "RailVerse NextGen v1.0.16 Pro: Permanent HWID stability fix across app updates (15s WMI timeout + retry + Registry HW cache + alt_hwid auto-heal in Worker v2.4) eliminating false '2nd PC / Access Denied' lockouts."
 }
