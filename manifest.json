@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 13,
+  "patch": 14,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.13 Pro: RSA/Rake-Sharing TBoard support, Consist Editor Select-All / Multi-Select Batch Auto-Fix & Multi-Consist Save fix, Strict Payware/Freeware Loco toggle, Special Coach isolation (Camping/RMS/Medical/ART/OHE/Vistadome/Parcel), Zero LHB/ICF mixing, Strict Paid->Paid preservation, Unified Activity Editor Auto-Fix, and Smart Pack + Loco-Matched AI Honker Replacer (BKS/MGW/JISOO + WAP7/WAG9/ALCO/EMD/VB)."
+  "changelog": "RailVerse NextGen v1.0.14 Pro: Smart MSTS / TRAINS / TRAINSET / parent & custom stock folder auto-detection, crash-proof per-folder TRAINSET scanning (fixes 0 Stock on locked/antivirus-guarded folders), Drive-root preservation, and accurate empty-TRAINSET warning."
 }
