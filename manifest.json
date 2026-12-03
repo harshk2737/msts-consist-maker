@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 16,
+  "patch": 17,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.16 Pro: Permanent HWID stability fix across app updates (15s WMI timeout + retry + Registry HW cache + alt_hwid auto-heal in Worker v2.4) eliminating false '2nd PC / Access Denied' lockouts."
+  "changelog": "RailVerse NextGen v1.0.17 Pro: Consist Maker ICF auto-SLR detection at rake ends with rear-only auto-flip (ICF only), and LHB front EOG/SLR auto-flip across LHB (VG), LHB (BGPro), LHB Shatabdi, and Tejas Express."
 }
