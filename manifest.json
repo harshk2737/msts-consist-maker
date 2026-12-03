@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 10,
+  "patch": 11,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.10 Pro: Fixed SLR->Sleeper TBoard mismatch, isolated HR locos from Auto-Edit/Auto-Fix, and enforced strict zero-mixing for Double-Stack / BLCA / BLCB / CONCOR container freight."
+  "changelog": "RailVerse NextGen v1.0.11 Pro: Fixed stale EaseMyTrip rake fetch priority (accurate live coach positions + GS coaches), cleaned EOG/SLR class display, and added Closed Window (Sleeper & General Only) + Realistic Mix + Closed Window modes in VG Variant Mix."
 }
