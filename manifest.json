@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 17,
+  "patch": 18,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.17 Pro: Consist Maker ICF auto-SLR detection at rake ends with rear-only auto-flip (ICF only), and LHB front EOG/SLR auto-flip across LHB (VG), LHB (BGPro), LHB Shatabdi, and Tejas Express."
+  "changelog": "RailVerse NextGen v1.0.18 Pro: Easy Freight Consist Maker, RSA TBoard toggle, Electric/Diesel/EMU-MEMU stock filters, strict no-wildcard Auto-Fix, Tejas/CONCOR/BCN-vs-BCNHL/Vande Bharat (RTW regular & RKR Sleeper) isolation, VG SLR & 3E->BGPro 3AC & HCPV TBoard fixes, EMU/MEMU last-coach auto-flip, HR loco Editor-only auto-fix, Consist Replacer (Magic Studio) renamed modes & safer defaults."
 }
