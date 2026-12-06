@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 19,
+  "patch": 0,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.19 Pro: Enhanced Studio Light Pro theme, Consist Maker Locomotive Picker full ALL TRAINSET STOCK type filter, Freight Rake Payware/Freeware/Production selector, Dynamic Auto-Detected Production Quick Auto-Fix (Apply to All Same) in Editor & Replacer modals, VG HCPV preservation in BGPro conversions, and dedicated AI Honker Remover."
+  "changelog": "RailVerse NextGen v1.0.0 Pro (Final): Clean login screen, hardened auth telemetry, TSRE5-style Replace in ALL Consists with Payware/Freeware & Production filters, VG_LHB_SLEEPER2 priority, universal Freight Caboose support, strict AI Honker protection, Enhanced Studio Light Pro theme."
 }
