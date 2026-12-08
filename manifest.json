@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 3,
+  "patch": 4,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.3 Pro: Added Consist Editor keyboard shortcuts + Keys popup, and added MRG/JISOO AI Horn Remover support."
+  "changelog": "RailVerse NextGen v1.0.4 Pro: Added SSL certificate fallback for older/unupdated Windows PCs and detailed network diagnostics."
 }
