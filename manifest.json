@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 7,
+  "patch": 8,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.7 Pro: Added Global Route & Activity Selector synced across Consist Editor, Activity Editor & Replacer; added 1-click Activity Installer (.zip/.rar/.7z/Folder) and 1-click Activity Packager (.zip); streamlined unified top bar."
+  "changelog": "RailVerse NextGen v1.0.8 Pro: Fixed Jio/Indian ISP internet connection error with IPv4 + native Windows curl fallback; 5x faster auto-update downloads with cache-busting and guaranteed EXE replacement to stop repeat-update prompts."
 }
