@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 8,
+  "patch": 5,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.8 Pro: Fixed Jio/Indian ISP internet connection error with IPv4 + native Windows curl fallback; 5x faster auto-update downloads with cache-busting and guaranteed EXE replacement to stop repeat-update prompts."
+  "changelog": "RailVerse NextGen v1.0.5 Pro: Amrit Bharat Express in Consist Maker (BGPro/OSW), strict BTPN/RORO/Freight isolation, JJJ/BRP Tejas, BRW/VG LHB HCPV & JJJ ICF HCPV, Payware Shatabdi & BRW MEMU priority, RYX_LHB VG Chair Car, WDG4/WDG4D separation, WAP-4 auto-fix, RTW/GJS Vande Bharat positional matching, and universal AI Honk removal."
 }
