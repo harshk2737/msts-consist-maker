@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 6,
+  "patch": 7,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.6 Pro: Fixed Consist Maker table column alignment so full coach filenames show clearly, auto-added front EOG (flipped) & rear SLR/EOG for LHB (VG & BGPro with VG SLR fallback) and front/rear SLR (rear flipped) for BGPro ICF."
+  "changelog": "RailVerse NextGen v1.0.7 Pro: Added Global Route & Activity Selector synced across Consist Editor, Activity Editor & Replacer; added 1-click Activity Installer (.zip/.rar/.7z/Folder) and 1-click Activity Packager (.zip); streamlined unified top bar."
 }
