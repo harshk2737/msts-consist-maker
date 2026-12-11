@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 10,
+  "patch": 11,
   "label": "Pro",
   "download_url": "",
   "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.10 Pro: Faster startup, performance improvements, and enhanced stability."
+  "changelog": "RailVerse NextGen v1.0.11 Pro: Faster startup, performance improvements, and enhanced stability."
 }
