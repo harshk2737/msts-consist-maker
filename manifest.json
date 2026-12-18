@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 16,
+  "patch": 17,
   "label": "Pro",
   "download_url": "",
-  "exe_url": "https://github.com/harshk2737/msts-consist-maker/releases/download/v1.0.16/Railverse.Consist.Maker.Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.16 Pro: Clean, minimal animated software update progress bar with live percentage and MB/s speed."
+  "exe_url": "https://github.com/harshk2737/msts-consist-maker/releases/download/v1.0.17/Railverse.Consist.Maker.Pro.exe",
+  "changelog": "RailVerse NextGen v1.0.17 Pro: Removed stock display limit — now shows 100% of your TRAINSET stock (including all VG, BGPro, OSW & Freeware coaches/locos) across Consist Editor, Activity Editor, Stock Picker & Consist Maker."
 }
