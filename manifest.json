@@ -1,9 +1,9 @@
 {
   "major": 1,
   "minor": 0,
-  "patch": 14,
+  "patch": 15,
   "label": "Pro",
   "download_url": "",
-  "exe_url": "https://raw.githubusercontent.com/harshk2737/msts-consist-maker/main/Railverse%20Consist%20Maker%20Pro.exe",
-  "changelog": "RailVerse NextGen v1.0.14 Pro: Added unlimited multi-locomotive support (Front MU/Twin/Triple + Rear/Banker locos) in Consist Maker for Freight & Passenger consists."
+  "exe_url": "https://github.com/harshk2737/msts-consist-maker/releases/download/v1.0.15/Railverse.Consist.Maker.Pro.exe",
+  "changelog": "RailVerse NextGen v1.0.15 Pro: Professional animated software update progress bar with live percentage, MB/s download speed, and 3-step Download -> Verify -> Restart tracker."
 }
